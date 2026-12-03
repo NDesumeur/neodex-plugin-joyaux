@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.joyaux",
   "repo": "NDesumeur/neodex-plugin-joyaux",
-  "version": "1.3.0",
-  "sha256": "20d72856ec1293babf38e9deec017a1f202f1afc0d5f209e461fde0baf3dfe2f",
-  "approvedAt": "2026-11-25T17:16:43.014Z",
+  "version": "1.3.1",
+  "sha256": "08bc2cb5cf97e74030a8dd96a71565000259e13bb5eb33c93b073a274f19b60e",
+  "approvedAt": "2026-12-03T13:21:54.668Z",
   "neobase": ">=4.0.0",
-  "signature": "hD8zgUQ3ORGctoAUbevj1/EQwSvj/sRh4+yYUKHzGezhW/Gq881s3HZf2q86XH6rhcaXUQGSCuQaB+EP15WVDA=="
+  "signature": "o76zlFLOTMt8MHfiu2PW4Y862HJrSgvnzq8ZosHtZV+HJop4q7vIygAjJ4CxrC9cj8X6TeVigejsuC4qIoP9AA=="
 }
